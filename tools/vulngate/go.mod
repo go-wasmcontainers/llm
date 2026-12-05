@@ -1,10 +1,13 @@
 module github.com/go-wasmcontainers/llm/tools/vulngate
 
-go 1.27.2
+go 1.27.4
 
 tool github.com/go-fleettools/fleettools/cmd/vulngate
 
 require (
-	github.com/go-fleettools/fleettools v0.20.1 // indirect
-	golang.org/x/mod v0.42.0 // indirect
+	github.com/go-fleettools/fleettools v0.219.0 // indirect
+	github.com/inconshreveable/mousetrap v1.1.0 // indirect
+	github.com/spf13/cobra v1.10.2 // indirect
+	github.com/spf13/pflag v1.1.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
 )
