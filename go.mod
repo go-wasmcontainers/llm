@@ -1,10 +1,10 @@
 module github.com/go-wasmcontainers/llm
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/go-gfx/webgpu v0.19.1
-	github.com/go-wasmcontainers/gpu v0.26.0
+	github.com/go-wasmcontainers/gpu v0.26.1
 )
 
 require github.com/go-virtio/gpu v0.10.0 // indirect
