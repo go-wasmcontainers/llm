@@ -4,5 +4,5 @@ github.com/go-gfx/wgsl v0.4.0 h1:SJOaSkvTcPvK9wdp3vM8ruXFvtxeFLvYEBLV3ZPm4zA=
 github.com/go-gfx/wgsl v0.4.0/go.mod h1:Fzzw0jXvB+zxCqmTDwvcu3B7PkIVJBcygl2dyDyDAgQ=
 github.com/go-virtio/gpu v0.10.0 h1:OQNYudPxHr8KB4e/eVRuCDGfC4+c5F/ljpUDD3A+Bg4=
 github.com/go-virtio/gpu v0.10.0/go.mod h1:xT7FjSKJXAS9+PMsP8q0lBYF/H4FTkOkKzOoM6BV3as=
-github.com/go-wasmcontainers/gpu v0.26.1 h1:e0EexTdhjdX0KhQRPlJ1MYWDXcDq2UNK7DS4kxkmqBQ=
-github.com/go-wasmcontainers/gpu v0.26.1/go.mod h1:x+K2hYEvcGaxLankKmVJnbrmZ3Zsa1T1Ip9q3NrgoKs=
+github.com/go-wasmcontainers/gpu v0.28.2 h1:UKjFQ+CgxDgJfg9qcqXzspjuuYJ6t721eiCHUZqgFpQ=
+github.com/go-wasmcontainers/gpu v0.28.2/go.mod h1:DzbcVkXF6kEkdW/NNBSIPGhKMtWCwfhw1JE5LRml1nM=
